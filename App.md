@@ -50,4 +50,4 @@ Khi build sẽ cho ra
     css/main.css
     js/main.js
 
-Lệnh giúp đỡ ``vhmissystem buill-client appname``. Để build lại toàn bộ client, sử dụng lệnh ``vhmissystem buill-client``
+Các lệnh của hệ thống để build client cho từng app và toàn bộ app là: ``vhmissystem buill-client appname``, ``vhmissystem buill-client``
